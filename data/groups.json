@@ -1,5 +1,24 @@
 [
   {
+    "id": "dubai-freelancer-visa-uae-tax-residency-hub-discord-16",
+    "title": "Nomads Official Discord Community",
+    "platform": "Discord",
+    "category": "Digital Nomads",
+    "memberCount": "48,000+ members",
+    "description": "Active global Discord for digital nomads, discussing low-tax countries, digital nomad visas, coliving spaces, and remote work tools.",
+    "joinUrl": "https://discord.gg/nomads",
+    "tags": [
+      "nomads",
+      "discord",
+      "visas",
+      "remotework"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "id": "dubai-freelancer-visa-uae-tax-residency-hub-reddit-15",
     "title": "r/AmerExit International Relocation",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -1100,24 +1119,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-18"
-  },
-  {
-    "id": "dubai-freelancer-visa-uae-tax-residency-hub-discord-16",
-    "title": "Nomads Official Discord Community",
-    "platform": "Discord",
-    "category": "Digital Nomads",
-    "memberCount": "48,000+ members",
-    "description": "Active global Discord for digital nomads, discussing low-tax countries, digital nomad visas, coliving spaces, and remote work tools.",
-    "joinUrl": "https://discord.gg/nomads",
-    "tags": [
-      "nomads",
-      "discord",
-      "visas",
-      "remotework"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "dubai-freelancer-visa-uae-tax-residency-hub-discord-17",
